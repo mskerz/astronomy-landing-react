@@ -1,27 +1,24 @@
 @import "tailwindcss";
 
 .bg-hero {
-  background-image: url("https://images.unsplash.com/photo-1516339901601-2e1b62dc0c45?q=80&w=671&auto=format&fit=crop&ixlib=rb-4.1.0");
-}
-
-.bg-about {
-  background-image: url("https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?fm=jpg&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YXN0cm9ub215fGVufDB8fDB8fHww&ixlib=rb-4.1.0&q=60&w=3000");
+  background-image: url("/image/bg-hero.avif");
   @apply bg-cover bg-center;
 }
 
-.bg-service {
-  background-image: url("https://images.unsplash.com/photo-1504333638930-c8787321eee0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+ 
+.bg-explore {
+  background-image: url("/image/bg-explore.webp");
   @apply bg-cover bg-center;
 }
 
 
 .bg-community{
-    background-image: url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-image: url("/image/bg-community.avif");
     @apply bg-cover bg-center;
 }
 
 .bg-contact{
-    background-image: url("https://images.unsplash.com/photo-1504333638930-c8787321eee0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-image: url("/image/bg-contact.avif");
     @apply bg-cover bg-center;
 }
 

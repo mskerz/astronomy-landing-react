@@ -1,3 +1,4 @@
+import React from "react";
 import "./style/section-bg.css";
 
 const communityVoices = [
@@ -20,8 +21,7 @@ const communityVoices = [
     role: "Science Educator",
   },
 ];
-
-export default function Community() {
+ function Community() {
   return (
     <section
       id="community"
@@ -59,3 +59,6 @@ export default function Community() {
     </section>
   );
 }
+
+
+export default React.memo(Community);

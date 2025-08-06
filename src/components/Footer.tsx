@@ -5,7 +5,7 @@ function Footer() {
         <p className="text-sm mb-2">
           &copy; {new Date().getFullYear()} AstroSite. All rights reserved.
         </p>
-        <p className="text-xs text-gray-500">
+        <p className="text-xs text-gray-300">
           Built with React, Tailwind CSS, and stardust ✨
         </p>
       </div>

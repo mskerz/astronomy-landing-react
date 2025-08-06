@@ -1,6 +1,7 @@
+import React from "react";
 import "./style/section-bg.css";
 
-export default function Hero() {
+  function Hero() {
   return (
     <section
       id="home"
@@ -35,3 +36,5 @@ export default function Hero() {
     </section>
   );
 }
+
+export default React.memo(Hero); // ✅ wrap ด้วย React.memo

@@ -1,3 +1,4 @@
+import React from "react";
 import "./style/section-bg.css";
 
 const items = [
@@ -22,11 +23,11 @@ const items = [
     icon: "🌌",
   },
 ];
-function Service() {
+function Explore() {
   return (
     <section
       id="services"
-      className="relative bg-service text-white h-screen scroll-mt-20 overflow-hidden"
+      className="relative bg-explore text-white h-screen scroll-mt-20 overflow-hidden"
     >
       {/* Overlay */}
       <div className="absolute inset-0 bg-black/60 backdrop-blur-sm"></div>
@@ -36,7 +37,7 @@ function Service() {
       <div className="absolute bottom-0 left-0 right-0 h-48 bg-gradient-to-t from-gray-950 via-transparent z-20 pointer-events-none" />
 
       {/* Ambient glowing blur */}
-      <div className="absolute -inset-10 blur-[160px] opacity-30 bg-indigo-500/70 rounded-full z-10" />
+      <div className="absolute -inset-10 blur-3xl opacity-20 bg-indigo-500/50 rounded-full z-10" />
 
       <div className="relative z-40 max-w-6xl mx-auto text-center flex flex-col items-center justify-center h-full">
         <h2 className="text-4xl md:text-5xl font-bold mb-4">
@@ -53,7 +54,7 @@ function Service() {
               key={index}
               className="bg-gray-900 bg-opacity-70 rounded-xl p-6 shadow-lg hover:shadow-indigo-500/30 transition-all duration-300"
             >
-              <div className="text-5xl mb-4">{item.icon}</div>
+              <div className="text-5xl mb-4" aria-hidden>{item.icon}</div>
               <h3 className="text-xl font-semibold mb-2">{item.title}</h3>
               <p className="text-gray-300 text-sm">{item.desc}</p>
             </div>
@@ -64,4 +65,4 @@ function Service() {
   );
 }
 
-export default Service;
+export default React.memo(Explore); // Explore;

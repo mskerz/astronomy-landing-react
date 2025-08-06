@@ -1,6 +1,6 @@
 import Contact from "../section/Contact";
 import Hero from "../section/Hero";
-import Service from "../section/Service";
+import Service from "../section/Explore";
 import Community from "../section/Community";
 
 function Home() {

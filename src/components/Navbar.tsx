@@ -1,6 +1,7 @@
 import { HashLink } from "react-router-hash-link";
 import { Rocket } from "lucide-react";
 import "./navbar.css"; // ใช้สำหรับ custom font หรือ animation เพิ่มเติม
+import { Link } from "react-router-dom";
 
 const menuItem = [
   { label: "Home", href: "#home" },
@@ -13,29 +14,18 @@ export default function Navbar() {
     <nav className="fixed top-0 left-0 w-full z-50 bg-transparent backdrop-blur-sm   transition-all">
       <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
         {/* Logo */}
-        <HashLink
-          smooth
-          to="/#home"
-          className="flex items-center space-x-2 group"
-        >
-          <Rocket
-            className="icon-logo-navbar"
-            size={24}
-          />
+        <Link to="/" className="flex items-center space-x-2 group">
+          <Rocket className="icon-logo-navbar" size={24} />
           <span className="text-white font-bold text-xl tracking-wider group-hover:text-indigo-300 transition">
             AstroHub
           </span>
-        </HashLink>
+        </Link>
 
         {/* Menu */}
         <ul className="hidden md:flex space-x-6">
           {menuItem.map((item, i) => (
             <li key={i}>
-              <HashLink
-                smooth
-                to={`/${item.href}`}
-                className="text-menu-item"
-              >
+              <HashLink smooth to={`/${item.href}`} className="text-menu-item">
                 {item.label}
               </HashLink>
             </li>

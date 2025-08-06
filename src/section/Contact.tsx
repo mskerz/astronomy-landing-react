@@ -1,3 +1,4 @@
+import React from "react";
 import "./style/section-bg.css";
 
 function Contact() {
@@ -49,7 +50,10 @@ function Contact() {
           </div>
 
           <div>
-            <label htmlFor="message" className="block text-sm text-gray-300 mb-2">
+            <label
+              htmlFor="message"
+              className="block text-sm text-gray-300 mb-2"
+            >
               Message
             </label>
             <textarea
@@ -74,4 +78,4 @@ function Contact() {
   );
 }
 
-export default Contact;
+export default React.memo(Contact);
