@@ -1,0 +1,12 @@
+@import "tailwindcss";
+.text-menu-item {
+    @apply text-gray-300 hover:text-indigo-400 transition font-medium text-lg tracking-wide;
+}
+
+.icon-logo-navbar {
+    @apply text-indigo-400 group-hover:rotate-45 transition-transform duration-300;
+}
+
+.text-logo-navbar {
+    @apply text-amber-600 text-xl font-semibold tracking-wide;
+}
