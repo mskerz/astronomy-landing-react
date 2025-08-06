@@ -48,7 +48,7 @@ AstroHub is a sleek, animated, and responsive landing page for astronomy enthusi
 ## 📁 How to Use
 
 ```bash
-git clone https://github.com/yourusername/astronomy-landing-react.git
+git clone https://github.com/mskerz/astronomy-landing-react.git
 cd astrohub
 npm install
 npm run dev
